@@ -1,0 +1,33 @@
+body{
+    background-color: #c8951d;
+    text-align: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 25px;
+}
+
+h1{                                         
+    color: #000000;
+    font-size: 60px;
+    height: 40px;
+}
+
+hr{
+    width: 70%;
+    border: 5px solid #ffff03d0;
+    border-radius: 100px;
+    margin: 30px auto
+
+}
+
+iframe{
+    border: solid 10px #ffff03d0;
+    border-radius: 50px;
+    
+}
+
+
+
+
+
+
+
